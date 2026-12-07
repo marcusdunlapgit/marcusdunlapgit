@@ -14,7 +14,8 @@
   - [osTicket: Post-Installation Configuration](https://github.com/marcusdunlapgit/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/marcusdunlapgit/ticket-lifecycle)
 - <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/marcusdunlapgit/configure-ad)
+  - [Active Directory, Part 1: Azure VMs, Network and DNS](https://github.com/marcusdunlapgit/configure-ad)
+  - [Active Directory, Part 2: Deploying AD DS, Users and Domain Join](https://github.com/marcusdunlapgit/deploying-ad)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/marcusdunlapgit/azure-network-protocols)
 - <b>Azure Portal</b>
   - [Microsoft Azure Overview](https://github.com/marcusdunlapgit/Azure_Information_Technology_Resources)
